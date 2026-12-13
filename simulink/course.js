@@ -564,7 +564,11 @@
       cache.set(id, text);
       render(lesson, text);
     } catch (e) {
-      setStatus("读取失败（网络受限）。可点上方 GitHub 链接直接看源文件，或稍后重试。");
+      setStatus(
+        guide
+          ? "源码注释未读取；已显示新手讲义，可点上方 GitHub 查看 .m 源文件。"
+          : "读取失败（网络受限）。可点上方 GitHub 链接直接看源文件，或稍后重试。"
+      );
     }
   }
 
